@@ -1,6 +1,6 @@
 # Ritesh Khokle Portfolio
 
-A modern personal portfolio website built for showcasing software development work, technical skills, projects, experience, and contact information. The site is designed as a polished single-page experience with a dark mode aesthetic, animated background effects, responsive layout, and strong visual branding.
+A responsive personal portfolio for Ritesh Khokle, a Computer Engineering student seeking Full-Stack Developer internship opportunities. It presents verified project work, technical skills, education, and contact links in a single-page layout.
 
 ## Live Demo
 
@@ -20,10 +20,11 @@ Open the site locally in a browser or deploy it to a static hosting platform suc
 - Responsive portfolio layout
 - Dark/light theme toggle
 - Hero section with profile image and CTA buttons
-- About, skills, projects, and experience sections
-- Featured project cards and social links
+- About, skills, projects, education, and learning sections
+- Project cards with implementation status and verified repository or live-site links
+- Internship-seeking profile and clickable contact details
 - Resume download button
-- Clean, modern glassmorphism-inspired UI
+- Reduced-motion support and responsive navigation
 
 ## Project Structure
 
@@ -67,7 +68,7 @@ You can also open `index.html` directly in a browser, although a local server is
 
 Update the following files to personalize the portfolio:
 
-- `index.html` — content, sections, links, text, metadata
+- `index.html` — content, sections, links, and metadata
 - `style.css` — layout, colors, spacing, styling
 - `main.js` — animations, interactions, theme behavior
 - `profile.jpg` — your photo

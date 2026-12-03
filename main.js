@@ -1,8 +1,10 @@
 let lenisInstance = null;
 
 document.addEventListener('DOMContentLoaded', () => {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   // Lenis Smooth Scroll Engine
-  initLenisScroll();
+  if (!prefersReducedMotion) initLenisScroll();
 
   // Theme Management
   initTheme();
@@ -13,17 +15,18 @@ document.addEventListener('DOMContentLoaded', () => {
   // Scroll Spy & Scroll Reveal Animations
   initScrollAnimations();
 
-  // WebGL Shader Background
-  initWebGLShader();
+  if (!prefersReducedMotion) {
+    // WebGL Shader Background
+    initWebGLShader();
 
-  // HTML5 Canvas Interactive Particles
-  initCanvasParticles();
+    // HTML5 Canvas Interactive Particles
+    initCanvasParticles();
+  }
 
   // Contact Form AJAX Handler
   initContactForm();
 
-  // Interactive 3D Hero Photo Card Tilt
-  initHeroCardTilt();
+  if (!prefersReducedMotion) initHeroCardTilt();
 });
 
 /* =========================================================================
@@ -155,6 +158,7 @@ function initMobileMenu() {
   function toggleMenu() {
     mobileNav.classList.toggle('open');
     hamburger.classList.toggle('active');
+    hamburger.setAttribute('aria-expanded', String(mobileNav.classList.contains('open')));
     
     // Animate hamburger to an X
     const spans = hamburger.querySelectorAll('span');
